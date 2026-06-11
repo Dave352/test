@@ -1,0 +1,7 @@
+interface:
+  display_name: "Design Rules Doc"
+  short_description: "Generate agent UI rules"
+  default_prompt: "Use $design-rules-doc to create a DESIGN.md from my design guide and connect it to AGENTS.md."
+
+policy:
+  allow_implicit_invocation: true
